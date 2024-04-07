@@ -1,0 +1,40 @@
+### Notes taken during 3/14 playtest
+
+- Stop everything for ear grow animation (it is happening while falling and is overrun by the in air animation). It should play upon landing
+- Adjust nav mesh to stop floatation
+- ~look at rabbit village~
+   - ~two story house roof clipping~
+   - ~fence posts floating~
+- Make sure what William presented about the narrative line comes through in the introductory scene
+- Intro Cutscene
+   - Add new camera angles in intro cutscene
+   - Add Particle System/Glow for oracle in cutscene
+   - Add jump
+- ~Fix artifacts on player shirt texture~
+- ~Replace Axe with Low Poly and more primitive axe~
+- Fix button flicker in dialogue
+- Chamomile rabbit should not hold flowers, maybe a teacup and change dialogue
+- Should rabbits with open quests turn to the player upon approach?
+- Add colliders to rabbits (moot as the models will change)
+- It is unclear which apple tree to interact with after speaking to the rabbit. Player would like to interact with any apples and be able to collect more. 
+- Remake boundary wall images
+- Grass is overly big...if it is this big, can we make it part when the player walks through it?
+- Add collider to transporter
+- ~Forest colliders are abrupt, add additional smaller colliders for better shape~
+- ~Add cattails and lilypads~
+- ~Dialogue on hopstacle course needs to direct the player more...Player was totally lost on what to do even once inside the course.~ (I added signs for direction and this may be enough, we need another virgin playtester to confirm it though)
+- Need a zone for the hopstacle timer?
+- ~Add signage that is manipulable (Post and rotatable arrow)~
+- Add fish swimming in water?
+- Need a progress bar for mushroom quest
+- ~Fix weird collider where could get under trees~ 
+   - <img width="250" alt="FAC13E2E-266A-42B1-B7CC-18A6FF5BCEBB" src="https://github.com/CSG-4013/23-24-Production/assets/106645400/6d574b12-fb55-47c6-9301-6e4695a8d697">  
+
+- Minimap shape change to circular to reduce weird clipping
+- Mushrooms need 360 vision
+- Disable melee in dialogue
+- Check sibblings dialogue to make sure the correct rabbit is talking
+- tutorial exit blocking dialogue - if yes, turn off all tutorial dialogue
+- Add counters to all quest collectables in inventory
+- Look at discord for Akram's pst about terrain texture tiling
+- ~Player can get caught in between house and hay bails~
