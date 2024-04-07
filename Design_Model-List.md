@@ -12,131 +12,131 @@ This page contains a list of models that the class has created. As you complete 
 ## Level 1
 
 ### Beehive [QUEST]
-![Beehive](https://github.com/CSG-4013/23-24-Production/assets/73131522/d70922b1-74dd-4ee0-be76-0f099cbb141c)
+![Beehive](images/Beehive.png)
 
 ### Honeycomb a (no honey) [QUEST]
-![honeycomb_a](https://github.com/CSG-4013/23-24-Production/assets/73131522/e7277072-2abd-4df6-99df-6b5927d1856d)
+![honeycomb_a](images/Honeycomb-A.png)
 
 ### Honeycomb b (honey) [QUEST]
-![honeycomb_b](https://github.com/CSG-4013/23-24-Production/assets/73131522/3b8e7bcc-31a4-44ea-a7e7-28b199cf21d4)
+![honeycomb_b](images/Honeycomb-B.png)
 
 ## Corn Stalks
 ### Corn Stalk a [QUEST]
-![Stalk_a](https://github.com/CSG-4013/23-24-Production/assets/73131522/3de65fce-ea0e-4cb5-8c68-22ce68b23425)
+![Stalk_a](images/CornStalk-A.png)
 
 ### Corn Stalk b [QUEST]
-![Stalk_b](https://github.com/CSG-4013/23-24-Production/assets/73131522/b1d23b8a-d8ea-45f9-839d-a89656f756fc)
+![Stalk_b](images/CornStalk-B.png)
 
 ### BulbTree_01
-![SM_BulbTree_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/d63ce281-08d7-4536-a77c-80db46feec28)
+![SM_BulbTree_01](images/BulbTree-01.jpg)
 
 ### BulbTree_02
-![SM_BulbTree_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/41308932-d952-45f9-9eb1-4ff3fef05e9d)
+![SM_BulbTree_02](images/BulbTree-02.jpg)
 
 ### BulbTree_03
-![SM_BulbTree_03](https://github.com/CSG-4013/23-24-Production/assets/106645400/696bfcef-ab3f-48d4-8afe-59523956eadf)
+![SM_BulbTree_03](images/BulbTree-03.jpg)
 
 ### BulbTree_04
-![SM_BulbTree_04](https://github.com/CSG-4013/23-24-Production/assets/106645400/8ad96f90-e52e-45f0-a493-e46794b2d038)
+![SM_BulbTree_04](images/BulbTree-04.jpg)
 
 ### Bush_01
-![SM_Bush_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/a2de1937-6b39-47c1-90a5-89aeb89d8472)
+![SM_Bush_01](images/Bush-01.jpg)
 
 ### Bush_02
-![SM_Bush_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/7c5b5920-4363-412b-839f-ae1a539bfca8)
+![SM_Bush_02](images/Bush-02.jpg)
 
 ### Cattail
-![SM_Cattail](https://github.com/CSG-4013/23-24-Production/assets/106645400/3160e76f-529a-4846-8311-0a4b4c7a9d73)
+![SM_Cattail](images/Cattail.jpg)
 
 ### Lilypad
-![SM_LilyPad](https://github.com/CSG-4013/23-24-Production/assets/106645400/207e3d1a-d509-4f49-aca5-d723bc529559)
+![SM_LilyPad](images/Lilypad.jpg)
 
 ### DeadTreeHusk
-![SM_DeadTreeHusk](https://github.com/CSG-4013/23-24-Production/assets/106645400/02c1e6d8-73f1-4b50-9f65-c82d0df8a98f)
+![SM_DeadTreeHusk](images/DeadTreeHusk.jpg)
 
 ### DeadTreeTall_01
-![SM_DeadTreeTall_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/40b9aa90-9299-4aef-8cc1-bdc84f555e6b)
+![SM_DeadTreeTall_01](images/DeadTreeTall.jpg)
 
 ### Flower_01
-![SM_Flower_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/efad64fb-a9db-4092-8dd2-f844694f5525)
+![SM_Flower_01](images/Flower-01.jpg)
 
 ### Flower_02
-![SM_Flower_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/e36d89b0-6aed-4925-93e4-ca70c3b6902b)
+![SM_Flower_02](images/Flower-02.jpg)
 
 ### GiantBulbTree_03
-![SM_GiantBulbTree_03](https://github.com/CSG-4013/23-24-Production/assets/106645400/e510e339-e937-4dcb-b28d-6887534ff1ef)
+![SM_GiantBulbTree_03](images/GiantBulbTree-03.jpg)
 
 ### GrassClump_01
-![SM_GrassClump_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/3032440a-4a2c-4c45-9146-40d1b71a00a2)
+![SM_GrassClump_01](images/GrassClump-01.jpg)
 
 ### GrassClump_02
-![SM_GrassClump_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/8453bd05-2a2e-4e15-b4b5-6107e0f5c006)
+![SM_GrassClump_02](images/GrassClump-02.jpg)
 
 ### GrassClump_03
-![SM_GrassClump_03](https://github.com/CSG-4013/23-24-Production/assets/106645400/e4179c56-9f9f-420a-a81e-00e1df44b038)
+![SM_GrassClump_03](images/GrassClump-03.jpg)
 
 ### PineTree_01
-![SM_PineTree_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/42be043e-773d-45d9-b448-ff02d43e06b0)
+![SM_PineTree_01](images/PineTree-01.jpg)
 
 ### PineTree_02
-![SM_PineTree_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/3e55ecd5-4736-4acd-9307-cdd22e3c9f8d)
+![SM_PineTree_02](images/PineTree-02.jpg)
 
 ### PineTree_03
-![SM_PineTree_03](https://github.com/CSG-4013/23-24-Production/assets/106645400/f0257860-ef97-4a77-83cc-e5e10bc0a027)
+![SM_PineTree_03](images/PineTree-03.jpg)
 
 ### SplitTree_01
-![SM_SplitTree_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/4620418d-7889-4dc0-ba7c-31e7d6e9f785)
+![SM_SplitTree_01](images/SplitTree-01.jpg)
 
 ### SplitTree_02
-![SM_SplitTree_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/f70de3c8-24c2-45bc-9824-9277090b8a77)
+![SM_SplitTree_02](images/SplitTree-02.jpg)
 
 ### SplitTree_03
-![SM_SplitTree_04](https://github.com/CSG-4013/23-24-Production/assets/106645400/4e392931-6afb-442e-850a-caf23fae53ee)
+![SM_SplitTree_04](images/SplitTree-03.jpg)
 
 ### Stone_01
-![SM_Stone_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/a6578834-02f5-40ea-886b-c9b4f8b0703f)
+![SM_Stone_01](images/Stone-01.jpg)
 
 ### Stone_02
-![SM_Stone_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/e3aadea8-cc12-43ea-9b50-73978dcd9f16)
+![SM_Stone_02](images/Stone-02.jpg)
 
 ### Stone_03
-![SM_Stone_03](https://github.com/CSG-4013/23-24-Production/assets/106645400/52021949-5ed9-42df-9b92-8c9231614b84)
+![SM_Stone_03](images/Stone-03.jpg)
 
 ### Stone_04
-![SM_Stone_04](https://github.com/CSG-4013/23-24-Production/assets/106645400/b242b73d-4a19-4d38-9595-6da19568645e)
+![SM_Stone_04](images/Stone-04.jpg)
 
 ### Stump_01
-![SM_Stump_01](https://github.com/CSG-4013/23-24-Production/assets/106645400/d8022e21-5fc9-4386-bc87-0ab55e227dc5)
+![SM_Stump_01](images/Stump-01.jpg)
 
 ### Stump_02
-![SM_Stump_02](https://github.com/CSG-4013/23-24-Production/assets/106645400/0672d8ba-72d7-4c16-a3da-1e309ec3577d)
+![SM_Stump_02](images/Stump-02.jpg)
 
 ### TotoroTree
-![SM_TotoroTree](https://github.com/CSG-4013/23-24-Production/assets/106645400/29446dba-2578-4722-82d4-931c8979d685)
+![SM_TotoroTree](images/TotoroTree.jpg)
 
 
 # Consumables
 ### Carrot [QUEST]
-![Carrot](https://github.com/CSG-4013/23-24-Production/assets/73131522/eafe2bb2-0a74-4dd4-acdd-03a5a95e1d36)
+![Carrot](images/Carrot.png)
 
 ## Corn
 ### Corn a [QUEST]
-![Corn_a](https://github.com/CSG-4013/23-24-Production/assets/73131522/48780084-e74f-426b-aa78-b1a5e36b3b7b)
+![Corn_a](images/Corn-A.png)
 
 ### Corn b [QUEST]
-![Corn_b](https://github.com/CSG-4013/23-24-Production/assets/73131522/0723e4be-3afa-4d30-8d40-c1d593ed42f5)
+![Corn_b](images/Corn-B.png)
 
 ### Jar of Honey [QUEST]  
 The material on this isn't great and should probably be redone by someone.  
-![HoneyJar](https://github.com/CSG-4013/23-24-Production/assets/73131522/fe61521f-4c8a-4987-9a7e-1ee4d9c3b000)
+![HoneyJar](images/HoneyJar.png)
 
 
 # Scattered Items
 ### Acorn
-![Acorn_01](https://github.com/CSG-4013/23-24-Production/assets/73131522/a0b6f4eb-9e68-4049-83c2-558cf25f5590)
+![Acorn_01](images/Acorn.png)
 
 ### Sunflower Seed [QUEST]
-![sunflowerSeed](https://github.com/CSG-4013/23-24-Production/assets/73131522/536bf0f0-a2b3-475f-9e30-a932927661c1)
+![sunflowerSeed](images/SunflowerSeed.png)
 
 
 # Structures
@@ -145,9 +145,9 @@ The material on this isn't great and should probably be redone by someone.
 
 ### Banner [QUEST] (start/end line)  
 Does this need to have knots where it is tied to the poles?  
-![Banner_a](https://github.com/CSG-4013/23-24-Production/assets/73131522/29aac999-e209-4a26-ae0f-222ccd9ea841)
+![Banner_a](images/Banner.png)
 
 ### Flower Pot [QUEST]
-![flowerpot](https://github.com/CSG-4013/23-24-Production/assets/73131522/ea01a924-b49b-4e07-ad5a-cc56bf6477b5)
+![flowerpot](images/FlowerPot.png)
 
 ### Clothes Line (TODO)

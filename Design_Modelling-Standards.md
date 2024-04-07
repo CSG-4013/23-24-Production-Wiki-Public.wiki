@@ -152,12 +152,12 @@ Content/…
 ## Handheld Asset Orientation Guidelines
 Each object created to be held in the hand should have the origin adjusted in Blender. The origin should be at the point the hand will grasp on the object. 
 
-<img width="591" alt="Screenshot 2024-02-06 133321" src="https://github.com/CSG-4013/23-24-Production/assets/106645400/936df7a9-2120-4186-b87f-59150238ea4e">
+<img width="591" src="images/Asset-Orientation-01.png">
 
 The object direction should be oriented with forward facing the negative X direction. In the example image below, the blade edge of the hatchet should be the forward side, and thus is oriented to be in the -X direction. Take the time to figure out what the forward face should be when the player is holding it and orient the model appropriately. 
 
-<img width="542" alt="Screenshot 2024-02-06 133338" src="https://github.com/CSG-4013/23-24-Production/assets/106645400/5d160513-8b48-4c9b-a397-8310a204629f">
+<img width="542" src="images/Asset-Orientation-02.png">
 
 All handheld objects should be exported with Y up selected. Be sure all transforms have been applied before putting them into the Unity project. 
 
-<img width="210" alt="Screenshot 2024-02-06 134336" src="https://github.com/CSG-4013/23-24-Production/assets/106645400/80f792fb-8f94-44f5-8ab1-5d62eda6313e">
+<img width="210" src="images/Asset-Transform-FBX-Export.png">
