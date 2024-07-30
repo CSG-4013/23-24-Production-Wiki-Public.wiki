@@ -11,6 +11,7 @@
     * [Model List](./Design_Model-List)
     * [UI Elements](./UI_Elements-List)
     * [Modelling Standards](./Design_Modelling-Standards)
+    * [Custom Watercolor Shader](./Custom-Watercolor-Shader)
   * Development
     * [Scripting Standards](./Development_Scripting-Standards)
     * User Guides
