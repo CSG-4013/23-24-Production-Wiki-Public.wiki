@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Executive Summary](./Exectuive-Summary)
-  * [Documentaton Guidelines](./Documentation-Guidelines)
+  * [Documentation Guidelines](./Documentation-Guidelines)
+  * [Asset List](./Asset-List)
   * Design
     * [Art Style Guide](./Design_Art-Style-Guide)
       * [Goat Huts](./Design_Art-Style-Guide_Goat-Huts)
