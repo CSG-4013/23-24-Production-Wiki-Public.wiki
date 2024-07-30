@@ -46,5 +46,5 @@ Part of Quests:
 - Exit Quest
 
 ## Related Pages
-[Stonehenge Quests](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Stonehenge_Quests)  
-[Stonehenge Cutscenes](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Stonehenge_Cutscenes)
+[Stonehenge Quests](./Narrative_Stonehenge_Quests)  
+[Stonehenge Cutscenes](./Narrative_Stonehenge_Cutscenes)
