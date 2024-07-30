@@ -1,5 +1,5 @@
 # READ This First
-The most up to date version of each model should be uploaded to the course OneDrive Folder. If you make changes, delete the old blender file from the OneDrive and upload the most up to date version. Keep your iterations **locally** but do **not put them in the OneDrive**.
+The most up to date version of each model should be uploaded to the course **OneDrive Folder**. If you make changes, delete the old blender file from the OneDrive and upload the most up to date version. Keep your iterations **locally** but do **not put them in the OneDrive**.
 This page contains a list of models that the class has created. As you complete models, please add them to this list. If it is an item requested by the narrative team, please append [QUEST] to the item on the list. Feel free to add headings as needed. 
 
 *Note that materials shown here do not reflect the final materials.
