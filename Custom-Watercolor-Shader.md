@@ -1,6 +1,6 @@
 Created by Zoe Delap
 
-Our custom shader is based on the [OToon shader](https://assetstore.unity.com/packages/vfx/shaders/otoon-urp-toon-shading-216102). However to meet the needs of this project, extensive modifications had to be made, in or for it to be both intuitive and extensible.
+Our custom shader is based on the [OToon shader](https://assetstore.unity.com/packages/vfx/shaders/otoon-urp-toon-shading-216102). However, to meet the needs of this project and create a watercolor effect that mimics the look of Ghibli films, we made extensive modifications to enhance its intuitiveness and extensibility.
 
 ## Key Features and Options
 * Cross Hatching: Adds a cross-hatching effect to give a hand-drawn appearance. You can adjust the density and angle of the hatching lines.
