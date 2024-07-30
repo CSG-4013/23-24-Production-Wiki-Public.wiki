@@ -1,3 +1,27 @@
+# Final Notes - After Semester Build
+- ~the bushes on the rock side of the map are awful. Need to consider changing these somehow or removing them. It is too bizarre to run through the massive bushes and having some with colliders and some without is frustratingly inconsistent.~     
+- ~menu semi-transparent background overlay isn't big enough (maybe it isn't set to scale?)~
+- ~in the beginning, if you go up the mountain and come down by Oskar it triggers his apple dialogue and doesn't not trigger the intro cutscene. if you walk back toward the valley and talk to him again it will trigger it but i think it could be avoided totally which would be VERY BAD. maybe it is a collider box size issue?~
+- ~the credits are not centered in the cutscene~
+- ~Lyon mentions giving the power-stone which we were supposed to completely cut from being mentioned~
+- ~Sheila says "zoom around" when giving you the Ram ability and it sounds like a camera/view thing. consider changing to "sprint around"~
+- ~Sheila also says mana, maybe change it to stamina?~
+- if you try to play the game again after winning, the zone3 music persists. 
+- ~fix mushroom texture to be in line with color palette~   
+- ~add a particle system in leu of death animation~  
+- ~take out the description of what the oracle and oskar are doing in the opening cut scene now they actually do it?~
+- ~jasper needs a collider~
+- ~flint still has this weird dialogue on him after he is released--> it is not on flint exactly, it is the interaction with the rock on flint but it isn't going away until you push f but if you do that during flints dialogue it breaks and doesn't come back...it should be destroyed with the breakable rock because the canvas and interactor are children of the breakable rock...  
+![image](https://github.com/CSG-4013/23-24-Production/assets/106645400/83a21e5e-83e0-4719-b733-a95d83562412)
+![image](https://github.com/CSG-4013/23-24-Production/assets/106645400/16fee09b-b60d-4ebf-8034-7d6d5eebbdac)~  
+- ~Can walk through Blanc~  
+- ~Change the LOD on flint's rock so that it can be seen from farther away~  
+Not Priority:
+- the player still controls the character during the eargrow animation  
+- suiki begins walking before her animation ends after you return the doll  
+- the end sequence of tasks are a bit confusing  
+- i got the rocket launcher in the beginning when i did the tutorial and when i went to play with it later it was no longer in my inventory but i don't know exactly when that happened  
+- oskar jumping in the begining is weird, consider suprised animation? will need to update controller and layers  
 # Notes taken during 4/19 Open House
 ## Design  
 - ~~Shash has a single vertex in foot that is stationary in animation~~  
