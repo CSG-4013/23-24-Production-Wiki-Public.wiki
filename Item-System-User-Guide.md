@@ -1,5 +1,4 @@
-# Item System User Guide
-Coleton Wheeler
+Prepared by Coleton Wheeler
 
 ## Overview
 * Each item is represented in the project by a scriptable object.
