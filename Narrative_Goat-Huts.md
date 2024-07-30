@@ -3,5 +3,5 @@ The **Goat Folk** are hardy, hardworking, and always fighting one another. Much 
 
 
 ## Related Pages
-[Goat Huts Quests](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Goat-Huts_Quests)  
-[Goat Huts Cutscenes](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Goat-Huts_Cutscenes)
+[Goat Huts Quests](./Narrative_Goat-Huts_Quests)  
+[Goat Huts Cutscenes](./Narrative_Goat-Huts_Cutscenes)
