@@ -17,7 +17,7 @@
       * [Dialogue System](./Development_User-Guides_Dialogue-System)
       * [Quest System](./Development_User-Guides_Quest-System)
       * [New AI System](./New-AI-System-Documentation-and-User-Guides)
-      * [Item System](./Development_User-Guides_Items)
+      * [Item System](./Item-System-User-Guide)
   * Narrative
     * [Goat Huts](./Narrative_Goat-Huts)
       * [Cutscenes](./Narrative_Goat-Huts_Cutscenes)
