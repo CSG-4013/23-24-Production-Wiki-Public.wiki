@@ -40,5 +40,5 @@ In an effort to create another world in a bottle, the wizard accidentally create
 
 
 ## Related Pages
-[Tower Quests](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Ruins_Quests)  
-[Tower Cutscenes](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Ruins_Cutscenes)
+[Tower Quests](./Narrative_Ruins_Quests)  
+[Tower Cutscenes](./Narrative_Ruins_Cutscenes)
