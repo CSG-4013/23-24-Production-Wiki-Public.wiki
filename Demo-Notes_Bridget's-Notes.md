@@ -1,4 +1,65 @@
-### Notes taken during 3/14 playtest
+# Notes taken during 4/19 Open House
+## Design  
+- ~~Shash has a single vertex in foot that is stationary in animation~~  
+- Need power stone model  
+- Need power stone sprite  
+- force stone model  
+- force stone sprite  
+- ~Get some materials back on creepy rabbits~  
+- rock prints look like dinosaur droppings  
+- rock people need colliders  
+- remake tree boundaries using mini-map images  
+- create rig for rabbits to turn and face player upon approach  
+- copy rig and look point from player/rabbits for rabbits to look at player
+- fill starting valley with chamomile flowers  
+- Player's melee needs to mask left arm  
+- consider modeling wall, kids thought was also fake (or draw it with better definition  
+- splashing when walking through water (animation? particle system?)  
+- give dev team interactable and outline color rgb info  
+- ~intro cutscene:~
+  - ~oskar big jump~
+  - ~oracle aura thing~  
+- add flicker to walls    
+- mossy:  
+  - ~change colors to palette~  
+  - should it flutter off and regrow?  
+  - make more degrees of coverage until complete?  
+  - be mentioned somewhere in narrative?  
+- Need new ~model, texture, and~ sprites for Deroc rabbit 
+
+
+## Development  
+- ~inventory UI vine lines size/space fix (talked to Coleton about this one already)~
+- title and cast texts need to move up to be centered in the first cutscene  
+- blackout on "death" doesn't cover up the UI, it is still visible  
+- make it so you can grab chamomile flowers whenever (maybe?)  
+- make it so the chamomile quest can be repeated infinitely for the healing item  
+- Mushrooms:
+  - health should deplete in the same direction as the player's health  
+  - the healthbar colors should be the same as the player's 
+  - the flat white rectangle should be replaced with the scrolly UI elements like the player's  
+- need a journal item that reminds you what to do when all the quests are complete  
+- ~Bridget's name is spelled incorrectly in the credits...should be Kurr~  
+- have more interactable items...apples that are healing, can pick any of them?  
+- interactable and outline colors need to be adjusted to the palette  
+- after talking to quartz, didn't get stoneskin and couldn't figure out how to get it but flint quest was active so should have had it
+
+## Narrative  
+- at the end of dialogue (Shash, Sheila, and others) there is weird colored/semi-transparent text  
+- need to add powerstones to quests  
+- since the oracle says the rabbits told him of their deeds should the rabbits walk to talk to the oracle after quest completion (will add more movement around the level from npcs and maybe they each have a line in case you try to talk to them during this walk)
+- tully is also named brewer rabbit, is this on purpose or is it a hangover from before they had names?  
+- change intro cutscene any mention of magic to pink
+
+
+## Sound  
+- it would be nice to have an array of sounds for each rabbit/rock character that could be cycled through or randomly chosen in dialogue  
+- water sounds when walking/swimming  
+
+
+
+
+# Notes taken during 3/14 playtest
 ## Development  
 - Stop everything for ear grow animation (it is happening while falling and is overrun by the in air animation). It should play upon landing
 - ~Adjust nav mesh to stop flotation~  
