@@ -55,5 +55,5 @@ In contrast to the rest of the village, the **Rabbit Oracle** is a feeble and sl
 
 
 ## Related Pages
-[Rabbit Village Quests](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Rabbit-Village_Quests)  
-[Rabbit Village Cutscenes](https://github.com/CSG-4013/23-24-Production/wiki/Narrative_Rabbit-Village_Cutscenes)
+[Rabbit Village Quests](./Narrative_Rabbit-Village_Quests)  
+[Rabbit Village Cutscenes](./Narrative_Rabbit-Village_Cutscenes)
