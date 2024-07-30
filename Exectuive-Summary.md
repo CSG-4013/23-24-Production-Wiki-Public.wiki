@@ -1,5 +1,5 @@
 # Game Overview
-**Title:** Blank Slate, Journey of Unkown & Unbound
+**Title:** Blank Slate, Journey of Unknown & Unbound
 
 **Platform:** PC
 
@@ -14,7 +14,7 @@
 Our team is dedicated to forging new frontiers in gaming with "Blank Slate", having meticulously crafted our own intricate game systems for dialogue, quest mechanics, and AI combat. Each aspect of our game, from the painstakingly designed 3D models, animations, and 2D graphics to the innovative custom shaders and original soundtrack, has been meticulously developed in-house. We aspire to immerse players in a world where their choices hold weight, guiding them on an unparalleled journey of self-discovery and empowerment. Through our collective dedication and creative ingenuity, we aim to redefine the boundaries of interactive storytelling, leaving an indelible mark on the gaming landscape.
 
 
-# Player Exerpeince
+# Player Experience
 
 You wake up in an ancient ruin, your past a blank slate, and find yourself in a whimsical wonderland. Your mission: seek out the only other individual who emerged from the ruins before you. 
 
