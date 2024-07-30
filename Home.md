@@ -1,5 +1,6 @@
-# Tandy School of Computer Science 
-## Computer Simulation & Gaming (CSG) - Senior Project 2023-2024
+# Tandy School of Computer Science, University of Tulsa
+## RH 2055 Studios
+### Computer Simulation & Gaming (CSG) - Senior Project 2023-2024
 ![blank_slate_logoBK](images/BlankSlate-Logo.png)
 
 
