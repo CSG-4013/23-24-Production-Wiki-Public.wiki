@@ -16,7 +16,7 @@
     * User Guides
       * [Dialogue System](./Development_User-Guides_Dialogue-System)
       * [Quest System](./Development_User-Guides_Quest-System)
-      * [New AI System](https://github.com/CSG-4013/23-24-Production/wiki/New-AI-System-Documentation-and-User-Guides)
+      * [New AI System](./New-AI-System-Documentation-and-User-Guides)
       * [Item System](./Development_User-Guides_Items)
   * Narrative
     * [Goat Huts](./Narrative_Goat-Huts)
